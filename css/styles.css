@@ -1,0 +1,80 @@
+body{
+    background-color: antiquewhite;
+}
+#txtPeso{
+    background-color: aqua;
+margin-left:50px ;
+text-align: center;
+border-radius: 5px;
+}
+#txtAltura{
+    background-color: aqua;
+margin-left: 50px;  
+text-align: center;
+border-radius: 5px;  
+}
+h1{
+    text-align: center;
+    background-color: yellow;
+    border-radius: 10px;  
+      margin-left:40px;
+    margin-right:40px; 
+}
+img{
+    padding: 5% 15% 5% 20%;
+    display:grid;
+    justify-content: center;
+
+}
+#btnCalcular{
+    background-color: greenyellow;
+margin-left: 50px;
+border-radius: 5px;
+box-shadow: 10px 5px 5px black;
+
+}
+label{
+    margin-left: 50px;
+    font-weight: bold;
+
+}      
+#resultadoIMC{
+    text-align: center;
+    color:rgb(50, 49, 49);
+    background-color: rgb(244, 244, 243);
+    border-radius: 10px;
+    font-weight:bold;
+    font-size: 30px;
+    box-shadow: 10px 5px 5px black;
+}  
+footer{
+    margin-left:30px;
+    margin-right:20px;
+    background-color: bisque;
+    text-align: center;
+}
+.siga{
+    text-align:center;
+    font-weight: bold;
+}
+.verde{
+    color:green;
+    background-color: white;
+    border-radius: 5px;
+}
+.amarillo{
+    color:yellow;
+    background-color: black;
+    border-radius: 5px;
+}
+.naranja{
+    color:orange;
+    background-color: green;
+    border-radius: 5px;
+}
+.rojo{
+    color:red;
+    background-color: black;
+    border-radius: 5px;
+}
+
